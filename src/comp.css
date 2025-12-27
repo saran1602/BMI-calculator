@@ -1,0 +1,74 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+   width: 100vw;
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: gold; 
+
+}
+.bmi-calculator{
+    width : 800px;
+    height : 500px;
+    padding : 20px;
+    background-color: aqua;
+    border-radius: 8px;
+    box-shadow: 0 0 10px black;
+    display : flex;
+}
+.box{
+    width : 350px;
+    background-image: url(assets/images.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.data{
+    flex : 1;
+    padding : 15px;
+}
+
+h1{
+    font-weight: 600;
+    color: gray;
+}
+.input-container{
+    margin-bottom: 5px;
+}
+input{
+    width: 100%;
+    padding : 10px;
+    margin-bottom: 10px;
+    font-size  : 18px;
+}
+button{
+    background-color: orangered;
+    border : none;
+    padding : 10px 20px;
+    font-size : 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+button:hover{
+    background-color: orange
+}
+.result{
+    margin-top: 20px;
+    padding : 10px;
+    border : 1px solid skyblue;
+    border-radius : 4px;
+}
+.errors{
+    color :red;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+.calc-btn{
+    padding: 10px;
+}
+.clear-btn{
+    padding: 10px;
+}
